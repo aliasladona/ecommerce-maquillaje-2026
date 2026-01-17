@@ -1,0 +1,43 @@
+[
+    {
+        "id":1,
+        "titulo":"base vogue",
+        "imagen":"../img/descarga.jpeg",
+        "precio":23.000,
+        "categoria":{
+            "nombre":"Maquillaje",
+            "id": "maquillaje"
+        }
+    },
+    {
+        "id":1,
+        "titulo":"iluminador",
+        "imagen":"../home/camper/descarga (10).jpeg",
+        "precio":44.000,
+        "categoria":{
+            "nombre":"Maquillaje",
+            "id": "maquillaje"
+        }
+    },
+    {
+        "id":1,
+        "titulo":"corrector",
+        "imagen":"../img/descarga.jpeg",
+        "precio":100.000,
+        "categoria":{
+            "nombre":"Maquillaje",
+            "id": "maquillaje"
+        }
+    },
+    {
+        "id":1,
+        "titulo":"corrector",
+        "imagen":"../img/descarga.jpeg",
+        "precio":100.000,
+        "categoria":{
+            "nombre":"Maquillaje",
+            "id": "maquillaje"
+        }
+    }
+]
+
